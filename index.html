@@ -10,6 +10,7 @@
   <header class="topbar">
     <nav class="nav">
       <button type="button" class="nav-btn active" id="navBoardBtn" data-i18n="navBoard">Доска настроения</button>
+      <button type="button" class="nav-btn" id="navMusicBtn" data-i18n="navMusic">Музыка</button>
       <button type="button" class="nav-btn" id="navDiaryBtn" data-i18n="navDiary">Дневник</button>
     </nav>
 
@@ -23,7 +24,7 @@
       </select>
 
       <div class="music-widget">
-        <input type="file" id="audioFileInput" accept="audio/*" class="file-input-hidden">
+        <input type="file" id="audioFileInput" accept="audio/*" multiple class="file-input-hidden">
         <button type="button" class="secondary-btn" id="musicPickBtn" data-i18n="musicBtn">🎵 Музыка</button>
         <button type="button" class="secondary-btn hidden" id="musicToggleBtn" title="Играть / Пауза">▶️</button>
         <span id="musicTrackName" class="music-track-badge hidden"></span>
@@ -93,7 +94,54 @@
       </section>
     </section>
 
-    <!-- РАЗДЕЛ 2: ВХОД ПО ПИН-КОДУ -->
+    <!-- РАЗДЕЛ 2: ПРИЛОЖЕНИЕ «МУЗЫКА» -->
+    <section id="musicView" class="hidden">
+      <section class="card music-app-card">
+        <div class="music-app-top">
+          <div>
+            <h1 data-i18n="musicAppTitle">Музыка</h1>
+            <p class="subtitle" data-i18n="musicAppSubtitle">Добавляй треки со своего устройства, собирай плейлист и слушай под настроение.</p>
+          </div>
+          <button type="button" class="fancy-add-btn" id="musicAppAddBtn" data-i18n="musicAddTracksBtn">➕ Добавить треки</button>
+        </div>
+
+        <div class="player-box">
+          <div class="player-now-playing">
+            <span class="player-disc" id="playerDisc" aria-hidden="true">💿</span>
+            <div class="player-meta">
+              <div class="player-title" id="playerCurrentTitle" data-i18n="musicNoTrack">Трек не выбран</div>
+              <div class="player-status" id="playerTimeLabel">00:00 / 00:00</div>
+            </div>
+          </div>
+
+          <input type="range" id="playerSeekInput" min="0" max="100" value="0" step="0.1" class="player-seek" aria-label="Перемотка трека" data-i18n-aria="seekLabel">
+
+          <div class="player-controls-row">
+            <button type="button" class="secondary-btn" id="playerShuffleBtn" title="Перемешать" data-i18n="shuffleBtn">🔀</button>
+            <button type="button" class="secondary-btn" id="playerPrevBtn" title="Предыдущий">⏮️</button>
+            <button type="button" id="playerPlayPauseBtn" class="player-main-btn" data-i18n="playBtn">▶️ Играть</button>
+            <button type="button" class="secondary-btn" id="playerNextBtn" title="Следующий">⏭️</button>
+            <button type="button" class="secondary-btn" id="playerRepeatBtn" title="Повтор" data-i18n="repeatBtn">🔁</button>
+
+            <label class="draw-size-wrap music-vol-wrap">
+              <span data-i18n="volumeLabel">🔊</span>
+              <input type="range" id="playerVolumeInput" min="0" max="100" value="80" aria-label="Громкость" data-i18n-aria="volumeLabel">
+              <span id="playerVolumeValue" class="draw-size-badge">80%</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="playlist-section">
+          <div class="playlist-header">
+            <h3 data-i18n="playlistHeading">Плейлист</h3>
+            <button type="button" class="secondary-btn tool-btn" id="clearPlaylistBtn" data-i18n="clearPlaylistBtn">Очистить список</button>
+          </div>
+          <ul id="musicPlaylist" class="playlist-list"></ul>
+        </div>
+      </section>
+    </section>
+
+    <!-- РАЗДЕЛ 3: ВХОД ПО ПИН-КОДУ -->
     <section id="pinGateView" class="hidden">
       <section class="card pin-card">
         <h2 id="pinGateTitle" data-i18n="pinLoginTitle">Вход в личный дневник</h2>
@@ -108,7 +156,7 @@
       </section>
     </section>
 
-    <!-- РАЗДЕЛ 3: ЛИЧНЫЙ ДНЕВНИК -->
+    <!-- РАЗДЕЛ 4: ЛИЧНЫЙ ДНЕВНИК -->
     <section id="diaryView" class="hidden">
       <section class="card">
         <div class="diary-header">
