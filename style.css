@@ -104,25 +104,11 @@ body {
 .nav,
 .atmosphere-controls,
 .header-actions,
-.lang-bar,
-.music-widget {
+.lang-bar {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
   align-items: center;
-}
-
-.music-track-badge {
-  max-width: 150px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  padding: 5px 10px;
-  border-radius: 999px;
-  background: var(--soft-pill);
-  border: 1px solid var(--border);
-  font-size: 0.8rem;
-  color: var(--text);
 }
 
 .lang-btn {
@@ -346,132 +332,6 @@ button.secondary-btn.active-tool {
   gap: 10px;
 }
 
-/* Приложение «Музыка» */
-.music-app-top,
-.playlist-header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-}
-
-.player-box {
-  padding: 18px;
-  border-radius: 18px;
-  border: 1px solid var(--border);
-  background: var(--canvas-bg);
-  margin-bottom: 18px;
-}
-
-.player-now-playing {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 12px;
-}
-
-.player-disc {
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  background: var(--soft-pill);
-  border: 2px solid var(--accent);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.6rem;
-  flex-shrink: 0;
-}
-
-.player-disc.spinning {
-  animation: spinDisc 4s linear infinite;
-}
-
-@keyframes spinDisc {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-.player-meta {
-  min-width: 0;
-  flex: 1;
-}
-
-.player-title {
-  font-weight: 700;
-  font-size: 1.05rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.player-status {
-  color: var(--muted);
-  font-size: 0.85rem;
-  margin-top: 2px;
-}
-
-.player-seek {
-  width: 100%;
-  margin: 6px 0 14px;
-}
-
-.player-controls-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-}
-
-.player-main-btn {
-  padding: 9px 18px;
-}
-
-.music-vol-wrap {
-  margin-left: auto;
-}
-
-.playlist-list {
-  list-style: none;
-  padding: 0;
-  margin: 10px 0 0;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.playlist-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 14px;
-  border-radius: 14px;
-  background: var(--canvas-bg);
-  border: 1px solid var(--border);
-  cursor: pointer;
-  transition: background 0.15s ease, border-color 0.15s ease;
-}
-
-.playlist-item:hover {
-  background: var(--soft-pill);
-}
-
-.playlist-item.active-track {
-  background: var(--soft-pill);
-  border-color: var(--accent);
-  font-weight: 600;
-}
-
-.playlist-track-title {
-  flex: 1;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
 .canvas,
 .modal-board-canvas {
   position: relative;
@@ -521,8 +381,28 @@ button.secondary-btn.active-tool {
   border-radius: 14px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   cursor: grab;
-  max-width: 230px;
+  max-width: 240px;
   word-wrap: break-word;
+}
+
+.audio-sticker-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.audio-play-mini {
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.audio-sticker-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .board-item img,
@@ -746,17 +626,13 @@ button.secondary-btn.active-tool {
     flex: 1;
     width: auto;
   }
-  .music-vol-wrap {
-    margin-left: 0;
-    width: 100%;
-  }
   .canvas,
   .modal-board-canvas {
     height: 300px;
     touch-action: none;
   }
   .board-item {
-    max-width: 175px;
+    max-width: 185px;
     font-size: 0.9rem;
   }
   .board-item img,
