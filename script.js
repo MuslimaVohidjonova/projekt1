@@ -13,6 +13,7 @@
   const TRANSLATIONS = {
     ru: {
       navBoard: "Доска настроения",
+      navMusic: "Музыка",
       navDiary: "Дневник",
       themeLabel: "Тема оформления",
       langLabel: "Язык сайта",
@@ -22,6 +23,19 @@
       themePeach: "🍑 Peach Sorbet",
       themeSky: "☁️ Baby Blue Sky",
       musicBtn: "🎵 Музыка",
+      musicAppTitle: "Музыка",
+      musicAppSubtitle: "Добавляй треки со своего устройства, собирай плейлист и слушай под настроение.",
+      musicAddTracksBtn: "➕ Добавить треки",
+      musicNoTrack: "Трек не выбран",
+      playBtn: "▶️ Играть",
+      pauseBtn: "⏸️ Пауза",
+      shuffleBtn: "🔀",
+      repeatBtn: "🔁",
+      seekLabel: "Перемотка трека",
+      volumeLabel: "🔊",
+      playlistHeading: "Плейлист",
+      clearPlaylistBtn: "Очистить список",
+      emptyPlaylist: "Плейлист пока пуст — нажми «Добавить треки», чтобы выбрать музыку с устройства.",
       nightOff: "🌙 Ночной черновик",
       nightOn: "🌙 Ночь: вкл",
       boardTitle: "Доска настроения",
@@ -97,6 +111,7 @@
     },
     en: {
       navBoard: "Mood Board",
+      navMusic: "Music",
       navDiary: "Diary",
       themeLabel: "Theme",
       langLabel: "Site language",
@@ -106,6 +121,19 @@
       themePeach: "🍑 Peach Sorbet",
       themeSky: "☁️ Baby Blue Sky",
       musicBtn: "🎵 Music",
+      musicAppTitle: "Music",
+      musicAppSubtitle: "Add tracks from your device, build your playlist, and listen to match your mood.",
+      musicAddTracksBtn: "➕ Add tracks",
+      musicNoTrack: "No track selected",
+      playBtn: "▶️ Play",
+      pauseBtn: "⏸️ Pause",
+      shuffleBtn: "🔀",
+      repeatBtn: "🔁",
+      seekLabel: "Seek track",
+      volumeLabel: "🔊",
+      playlistHeading: "Playlist",
+      clearPlaylistBtn: "Clear list",
+      emptyPlaylist: "Playlist is empty — tap «Add tracks» to pick audio from your device.",
       nightOff: "🌙 Night draft",
       nightOn: "🌙 Night: on",
       boardTitle: "Mood Board",
@@ -181,6 +209,7 @@
     },
     uz: {
       navBoard: "Kayfiyat taxtasi",
+      navMusic: "Musiqa",
       navDiary: "Kundalik",
       themeLabel: "Mavzu",
       langLabel: "Sayt tili",
@@ -190,6 +219,19 @@
       themePeach: "🍑 Peach Sorbet",
       themeSky: "☁️ Baby Blue Sky",
       musicBtn: "🎵 Musiqa",
+      musicAppTitle: "Musiqa",
+      musicAppSubtitle: "Qurilmadan treklar qo'shing, pleylist tuzing va kayfiyatga mos tinglang.",
+      musicAddTracksBtn: "➕ Trek qo'shish",
+      musicNoTrack: "Trek tanlanmagan",
+      playBtn: "▶️ Ijro",
+      pauseBtn: "⏸️ Pauza",
+      shuffleBtn: "🔀",
+      repeatBtn: "🔁",
+      seekLabel: "Trekni o'tkazish",
+      volumeLabel: "🔊",
+      playlistHeading: "Pleylist",
+      clearPlaylistBtn: "Ro'yxatni tozalash",
+      emptyPlaylist: "Pleylist bo'sh — qurilmadan audio tanlash uchun «Trek qo'shish»ni bosing.",
       nightOff: "🌙 Tungi qoralama",
       nightOn: "🌙 Tun: yoqiq",
       boardTitle: "Kayfiyat taxtasi",
@@ -265,6 +307,7 @@
     },
     zh: {
       navBoard: "心情板",
+      navMusic: "音乐",
       navDiary: "日记",
       themeLabel: "主题",
       langLabel: "网站语言",
@@ -274,6 +317,19 @@
       themePeach: "🍑 Peach Sorbet",
       themeSky: "☁️ Baby Blue Sky",
       musicBtn: "🎵 音乐",
+      musicAppTitle: "音乐",
+      musicAppSubtitle: "从设备添加音频，创建播放列表，伴随心情聆听。",
+      musicAddTracksBtn: "➕ 添加曲目",
+      musicNoTrack: "未选择曲目",
+      playBtn: "▶️ 播放",
+      pauseBtn: "⏸️ 暂停",
+      shuffleBtn: "🔀",
+      repeatBtn: "🔁",
+      seekLabel: "播放进度",
+      volumeLabel: "🔊",
+      playlistHeading: "播放列表",
+      clearPlaylistBtn: "清空列表",
+      emptyPlaylist: "播放列表为空——点击“添加曲目”从设备选择音频。",
       nightOff: "🌙 夜间草稿",
       nightOn: "🌙 夜间：开启",
       boardTitle: "心情板",
@@ -349,6 +405,7 @@
     },
     ko: {
       navBoard: "무드보드",
+      navMusic: "음악",
       navDiary: "일기",
       themeLabel: "테마",
       langLabel: "사이트 언어",
@@ -358,6 +415,19 @@
       themePeach: "🍑 Peach Sorbet",
       themeSky: "☁️ Baby Blue Sky",
       musicBtn: "🎵 음악",
+      musicAppTitle: "음악",
+      musicAppSubtitle: "기기의 트랙을 추가하고 플레이리스트를 만들어 기분에 맞게 감상하세요.",
+      musicAddTracksBtn: "➕ 트랙 추가",
+      musicNoTrack: "선택된 트랙 없음",
+      playBtn: "▶️ 재생",
+      pauseBtn: "⏸️ 일시정지",
+      shuffleBtn: "🔀",
+      repeatBtn: "🔁",
+      seekLabel: "재생 위치",
+      volumeLabel: "🔊",
+      playlistHeading: "플레이리스트",
+      clearPlaylistBtn: "목록 지우기",
+      emptyPlaylist: "플레이리스트가 비어 있습니다 — 기기에서 오디오를 고르려면 «트랙 추가»를 누르세요.",
       nightOff: "🌙 야간 초안",
       nightOn: "🌙 야간: 켜짐",
       boardTitle: "무드보드",
@@ -433,6 +503,7 @@
     },
     de: {
       navBoard: "Moodboard",
+      navMusic: "Musik",
       navDiary: "Tagebuch",
       themeLabel: "Design",
       langLabel: "Seitensprache",
@@ -442,6 +513,19 @@
       themePeach: "🍑 Peach Sorbet",
       themeSky: "☁️ Baby Blue Sky",
       musicBtn: "🎵 Musik",
+      musicAppTitle: "Musik",
+      musicAppSubtitle: "Füge Titel von deinem Gerät hinzu, erstelle eine Playlist und höre passend zur Stimmung.",
+      musicAddTracksBtn: "➕ Titel hinzufügen",
+      musicNoTrack: "Kein Titel gewählt",
+      playBtn: "▶️ Abspielen",
+      pauseBtn: "⏸️ Pause",
+      shuffleBtn: "🔀",
+      repeatBtn: "🔁",
+      seekLabel: "Position",
+      volumeLabel: "🔊",
+      playlistHeading: "Playlist",
+      clearPlaylistBtn: "Liste leeren",
+      emptyPlaylist: "Playlist ist leer — tippe auf «Titel hinzufügen», um Audio vom Gerät zu wählen.",
       nightOff: "🌙 Nacht-Entwurf",
       nightOn: "🌙 Nacht: an",
       boardTitle: "Moodboard",
@@ -517,6 +601,7 @@
     },
     es: {
       navBoard: "Tablero de ánimo",
+      navMusic: "Música",
       navDiary: "Diario",
       themeLabel: "Tema",
       langLabel: "Idioma del sitio",
@@ -526,6 +611,19 @@
       themePeach: "🍑 Peach Sorbet",
       themeSky: "☁️ Baby Blue Sky",
       musicBtn: "🎵 Música",
+      musicAppTitle: "Música",
+      musicAppSubtitle: "Añade pistas desde tu dispositivo, arma tu lista y escucha según tu ánimo.",
+      musicAddTracksBtn: "➕ Añadir pistas",
+      musicNoTrack: "Sin pista seleccionada",
+      playBtn: "▶️ Reproducir",
+      pauseBtn: "⏸️ Pausa",
+      shuffleBtn: "🔀",
+      repeatBtn: "🔁",
+      seekLabel: "Posición",
+      volumeLabel: "🔊",
+      playlistHeading: "Lista de reproducción",
+      clearPlaylistBtn: "Vaciar lista",
+      emptyPlaylist: "La lista está vacía — pulsa «Añadir pistas» para elegir audio de tu dispositivo.",
       nightOff: "🌙 Borrador nocturno",
       nightOn: "🌙 Noche: activa",
       boardTitle: "Tablero de ánimo",
@@ -615,6 +713,168 @@
   let drawingEnabled = false;
   let eraserEnabled = false;
 
+  // Состояние приложения «Музыка»
+  const playlist = [];
+  let currentTrackIdx = -1;
+  let shuffleEnabled = false;
+  let repeatEnabled = false;
+  const userAudioPlayer = new Audio();
+  userAudioPlayer.volume = 0.8;
+
+  const boardView = document.getElementById("boardView");
+  const musicView = document.getElementById("musicView");
+  const pinGateView = document.getElementById("pinGateView");
+  const diaryView = document.getElementById("diaryView");
+  const navBoardBtn = document.getElementById("navBoardBtn");
+  const navMusicBtn = document.getElementById("navMusicBtn");
+  const navDiaryBtn = document.getElementById("navDiaryBtn");
+
+  const playerCurrentTitle = document.getElementById("playerCurrentTitle");
+  const playerTimeLabel = document.getElementById("playerTimeLabel");
+  const playerSeekInput = document.getElementById("playerSeekInput");
+  const playerPlayPauseBtn = document.getElementById("playerPlayPauseBtn");
+  const playerDisc = document.getElementById("playerDisc");
+  const musicPlaylistEl = document.getElementById("musicPlaylist");
+  const musicToggleBtn = document.getElementById("musicToggleBtn");
+  const musicTrackName = document.getElementById("musicTrackName");
+
+  function formatDuration(sec) {
+    if (!isFinite(sec) || sec < 0) return "00:00";
+    const total = Math.floor(sec);
+    const m = Math.floor(total / 60);
+    const s = total % 60;
+    return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+  }
+
+  function renderPlaylist() {
+    if (!musicPlaylistEl) return;
+    musicPlaylistEl.innerHTML = "";
+
+    if (!playlist.length) {
+      const empty = document.createElement("li");
+      empty.className = "subtitle";
+      empty.textContent = t("emptyPlaylist");
+      musicPlaylistEl.appendChild(empty);
+      return;
+    }
+
+    playlist.forEach(function (track, idx) {
+      const li = document.createElement("li");
+      li.className = "playlist-item" + (idx === currentTrackIdx ? " active-track" : "");
+
+      const titleSpan = document.createElement("span");
+      titleSpan.className = "playlist-track-title";
+      titleSpan.textContent = (idx === currentTrackIdx ? "🎧 " : "🎵 ") + track.name;
+
+      const delBtn = document.createElement("button");
+      delBtn.type = "button";
+      delBtn.className = "secondary-btn tool-btn";
+      delBtn.textContent = "×";
+      delBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        removeTrackAt(idx);
+      });
+
+      li.addEventListener("click", function () {
+        playTrackAt(idx, true);
+      });
+
+      li.append(titleSpan, delBtn);
+      musicPlaylistEl.appendChild(li);
+    });
+  }
+
+  function syncPlayerUI() {
+    const activeTrack = currentTrackIdx >= 0 ? playlist[currentTrackIdx] : null;
+    const playing = Boolean(activeTrack) && !userAudioPlayer.paused;
+
+    if (playerCurrentTitle) {
+      playerCurrentTitle.textContent = activeTrack ? activeTrack.name : t("musicNoTrack");
+    }
+    if (playerPlayPauseBtn) {
+      playerPlayPauseBtn.textContent = playing ? t("pauseBtn") : t("playBtn");
+    }
+    if (playerDisc) {
+      playerDisc.classList.toggle("spinning", playing);
+    }
+    if (musicToggleBtn) {
+      musicToggleBtn.classList.toggle("hidden", !activeTrack);
+      musicToggleBtn.textContent = playing ? "⏸️" : "▶️";
+      musicToggleBtn.classList.toggle("active-tool", playing);
+    }
+    if (musicTrackName) {
+      if (activeTrack) {
+        musicTrackName.textContent = activeTrack.name;
+        musicTrackName.classList.remove("hidden");
+      } else {
+        musicTrackName.classList.add("hidden");
+      }
+    }
+    if (playerTimeLabel) {
+      playerTimeLabel.textContent = formatDuration(userAudioPlayer.currentTime) + " / " + formatDuration(userAudioPlayer.duration);
+    }
+    if (playerSeekInput && isFinite(userAudioPlayer.duration) && userAudioPlayer.duration > 0) {
+      playerSeekInput.value = String((userAudioPlayer.currentTime / userAudioPlayer.duration) * 100);
+    } else if (playerSeekInput) {
+      playerSeekInput.value = "0";
+    }
+    renderPlaylist();
+  }
+
+  function playTrackAt(idx, shouldPlay) {
+    if (idx < 0 || idx >= playlist.length) {
+      currentTrackIdx = -1;
+      userAudioPlayer.pause();
+      userAudioPlayer.removeAttribute("src");
+      syncPlayerUI();
+      return;
+    }
+    currentTrackIdx = idx;
+    userAudioPlayer.src = playlist[idx].url;
+    userAudioPlayer.loop = repeatEnabled;
+    if (shouldPlay) {
+      userAudioPlayer.play().then(syncPlayerUI).catch(syncPlayerUI);
+    }
+    syncPlayerUI();
+  }
+
+  function removeTrackAt(idx) {
+    const removed = playlist[idx];
+    if (removed && removed.url) {
+      URL.revokeObjectURL(removed.url);
+    }
+    playlist.splice(idx, 1);
+
+    if (!playlist.length) {
+      currentTrackIdx = -1;
+      userAudioPlayer.pause();
+      userAudioPlayer.removeAttribute("src");
+    } else if (idx === currentTrackIdx) {
+      const nextIdx = Math.min(idx, playlist.length - 1);
+      playTrackAt(nextIdx, !userAudioPlayer.paused);
+    } else if (idx < currentTrackIdx) {
+      currentTrackIdx -= 1;
+    }
+    syncPlayerUI();
+  }
+
+  function addFilesToPlaylist(fileList) {
+    if (!fileList || !fileList.length) return;
+    let firstAddedIdx = -1;
+    for (let i = 0; i < fileList.length; i++) {
+      const file = fileList[i];
+      if (!file) continue;
+      const url = URL.createObjectURL(file);
+      playlist.push({ name: file.name, url: url });
+      if (firstAddedIdx === -1) firstAddedIdx = playlist.length - 1;
+    }
+    if (currentTrackIdx === -1 && firstAddedIdx !== -1) {
+      playTrackAt(firstAddedIdx, true);
+    } else {
+      syncPlayerUI();
+    }
+  }
+
   function applyLanguage(lang) {
     if (!TRANSLATIONS[lang]) return;
     currentLang = lang;
@@ -679,6 +939,7 @@
       }
     }
 
+    syncPlayerUI();
     renderPlans();
     renderEntries();
   }
@@ -763,66 +1024,158 @@
     if (e.target === permModal) closePermissionModal();
   });
 
-  // 4. Кнопка «🎵 Музыка» — загрузка своего звука с устройства с запросом разрешения
+  // 4. Загрузка своих аудиофайлов и управление приложением «Музыка»
   const audioFileInput = document.getElementById("audioFileInput");
   const musicPickBtn = document.getElementById("musicPickBtn");
-  const musicToggleBtn = document.getElementById("musicToggleBtn");
-  const musicTrackName = document.getElementById("musicTrackName");
-  const userAudioPlayer = new Audio();
-  let currentAudioUrl = null;
+  const musicAppAddBtn = document.getElementById("musicAppAddBtn");
+  const playerPlayPauseBtnEl = document.getElementById("playerPlayPauseBtn");
+  const playerPrevBtn = document.getElementById("playerPrevBtn");
+  const playerNextBtn = document.getElementById("playerNextBtn");
+  const playerShuffleBtn = document.getElementById("playerShuffleBtn");
+  const playerRepeatBtn = document.getElementById("playerRepeatBtn");
+  const playerVolumeInput = document.getElementById("playerVolumeInput");
+  const playerVolumeValue = document.getElementById("playerVolumeValue");
+  const clearPlaylistBtn = document.getElementById("clearPlaylistBtn");
 
-  function updateMusicToggleIcon() {
-    if (!musicToggleBtn) return;
-    const playing = Boolean(currentAudioUrl) && !userAudioPlayer.paused;
-    musicToggleBtn.textContent = playing ? "⏸️" : "▶️";
-    musicToggleBtn.classList.toggle("active-tool", playing);
+  function triggerAudioPicker() {
+    if (localStorage.getItem(AUDIO_PERM_KEY) === "granted") {
+      audioFileInput.click();
+    } else {
+      openPermissionModal(audioFileInput, "audio");
+    }
   }
 
   if (musicPickBtn && audioFileInput) {
-    musicPickBtn.addEventListener("click", function () {
-      if (localStorage.getItem(AUDIO_PERM_KEY) === "granted") {
-        audioFileInput.click();
-      } else {
-        openPermissionModal(audioFileInput, "audio");
-      }
-    });
-
+    musicPickBtn.addEventListener("click", triggerAudioPicker);
     audioFileInput.addEventListener("change", function () {
-      const file = audioFileInput.files && audioFileInput.files[0];
-      if (!file) return;
-      if (currentAudioUrl) {
-        URL.revokeObjectURL(currentAudioUrl);
-      }
-      currentAudioUrl = URL.createObjectURL(file);
-      userAudioPlayer.src = currentAudioUrl;
-      userAudioPlayer.loop = true;
-      userAudioPlayer.play().then(updateMusicToggleIcon).catch(updateMusicToggleIcon);
-
-      if (musicTrackName) {
-        musicTrackName.textContent = file.name;
-        musicTrackName.classList.remove("hidden");
-      }
-      if (musicToggleBtn) {
-        musicToggleBtn.classList.remove("hidden");
-      }
+      addFilesToPlaylist(audioFileInput.files);
+      audioFileInput.value = "";
     });
+  }
+
+  if (musicAppAddBtn) {
+    musicAppAddBtn.addEventListener("click", triggerAudioPicker);
   }
 
   if (musicToggleBtn) {
     musicToggleBtn.addEventListener("click", function () {
-      if (!currentAudioUrl) return;
+      if (currentTrackIdx === -1 && playlist.length) {
+        playTrackAt(0, true);
+        return;
+      }
+      if (!playlist.length) return;
       if (userAudioPlayer.paused) {
-        userAudioPlayer.play().then(updateMusicToggleIcon).catch(updateMusicToggleIcon);
+        userAudioPlayer.play().then(syncPlayerUI).catch(syncPlayerUI);
       } else {
         userAudioPlayer.pause();
-        updateMusicToggleIcon();
+        syncPlayerUI();
       }
     });
   }
 
-  userAudioPlayer.addEventListener("play", updateMusicToggleIcon);
-  userAudioPlayer.addEventListener("pause", updateMusicToggleIcon);
-  userAudioPlayer.addEventListener("ended", updateMusicToggleIcon);
+  if (playerPlayPauseBtnEl) {
+    playerPlayPauseBtnEl.addEventListener("click", function () {
+      if (!playlist.length) return;
+      if (currentTrackIdx === -1) {
+        playTrackAt(0, true);
+        return;
+      }
+      if (userAudioPlayer.paused) {
+        userAudioPlayer.play().then(syncPlayerUI).catch(syncPlayerUI);
+      } else {
+        userAudioPlayer.pause();
+        syncPlayerUI();
+      }
+    });
+  }
+
+  if (playerPrevBtn) {
+    playerPrevBtn.addEventListener("click", function () {
+      if (!playlist.length) return;
+      const prevIdx = currentTrackIdx <= 0 ? playlist.length - 1 : currentTrackIdx - 1;
+      playTrackAt(prevIdx, true);
+    });
+  }
+
+  if (playerNextBtn) {
+    playerNextBtn.addEventListener("click", function () {
+      if (!playlist.length) return;
+      if (shuffleEnabled && playlist.length > 1) {
+        let rand = Math.floor(Math.random() * playlist.length);
+        if (rand === currentTrackIdx) rand = (currentTrackIdx + 1) % playlist.length;
+        playTrackAt(rand, true);
+      } else {
+        const nextIdx = (currentTrackIdx + 1) % playlist.length;
+        playTrackAt(nextIdx, true);
+      }
+    });
+  }
+
+  if (playerShuffleBtn) {
+    playerShuffleBtn.addEventListener("click", function () {
+      shuffleEnabled = !shuffleEnabled;
+      playerShuffleBtn.classList.toggle("active-tool", shuffleEnabled);
+    });
+  }
+
+  if (playerRepeatBtn) {
+    playerRepeatBtn.addEventListener("click", function () {
+      repeatEnabled = !repeatEnabled;
+      userAudioPlayer.loop = repeatEnabled;
+      playerRepeatBtn.classList.toggle("active-tool", repeatEnabled);
+    });
+  }
+
+  if (playerSeekInput) {
+    playerSeekInput.addEventListener("input", function () {
+      if (!isFinite(userAudioPlayer.duration) || userAudioPlayer.duration <= 0) return;
+      const pct = Number(playerSeekInput.value) || 0;
+      userAudioPlayer.currentTime = (pct / 100) * userAudioPlayer.duration;
+      syncPlayerUI();
+    });
+  }
+
+  if (playerVolumeInput) {
+    playerVolumeInput.addEventListener("input", function () {
+      const volPct = Math.max(0, Math.min(100, Number(playerVolumeInput.value) || 0));
+      userAudioPlayer.volume = volPct / 100;
+      if (playerVolumeValue) playerVolumeValue.textContent = volPct + "%";
+    });
+  }
+
+  if (clearPlaylistBtn) {
+    clearPlaylistBtn.addEventListener("click", function () {
+      playlist.forEach(function (tr) {
+        if (tr.url) URL.revokeObjectURL(tr.url);
+      });
+      playlist.length = 0;
+      currentTrackIdx = -1;
+      userAudioPlayer.pause();
+      userAudioPlayer.removeAttribute("src");
+      syncPlayerUI();
+    });
+  }
+
+  userAudioPlayer.addEventListener("timeupdate", syncPlayerUI);
+  userAudioPlayer.addEventListener("loadedmetadata", syncPlayerUI);
+  userAudioPlayer.addEventListener("play", syncPlayerUI);
+  userAudioPlayer.addEventListener("pause", syncPlayerUI);
+  userAudioPlayer.addEventListener("ended", function () {
+    if (repeatEnabled) return;
+    if (!playlist.length) {
+      syncPlayerUI();
+      return;
+    }
+    if (shuffleEnabled && playlist.length > 1) {
+      let rand = Math.floor(Math.random() * playlist.length);
+      if (rand === currentTrackIdx) rand = (currentTrackIdx + 1) % playlist.length;
+      playTrackAt(rand, true);
+    } else if (currentTrackIdx + 1 < playlist.length) {
+      playTrackAt(currentTrackIdx + 1, true);
+    } else {
+      syncPlayerUI();
+    }
+  });
 
   function setupMediaPicker(fileInputEl, labelEl, textEl) {
     labelEl.addEventListener("click", function (e) {
@@ -899,13 +1252,7 @@
     });
   }
 
-  // 5. Навигация между Доской, ПИН-экраном и Дневником
-  const boardView = document.getElementById("boardView");
-  const pinGateView = document.getElementById("pinGateView");
-  const diaryView = document.getElementById("diaryView");
-  const navBoardBtn = document.getElementById("navBoardBtn");
-  const navDiaryBtn = document.getElementById("navDiaryBtn");
-
+  // 5. Навигация между Доской, Музыкой, ПИН-экраном и Дневником
   const pinGateTitle = document.getElementById("pinGateTitle");
   const pinGateSubtitle = document.getElementById("pinGateSubtitle");
   const pinInput = document.getElementById("pinInput");
@@ -913,22 +1260,38 @@
   const pinErrorText = document.getElementById("pinErrorText");
   const pinSubmitBtn = document.getElementById("pinSubmitBtn");
 
+  function setActiveNav(activeBtn) {
+    [navBoardBtn, navMusicBtn, navDiaryBtn].forEach(function (btn) {
+      if (btn) btn.classList.toggle("active", btn === activeBtn);
+    });
+  }
+
   function showBoardView() {
     diaryUnlocked = false;
     boardView.classList.remove("hidden");
+    musicView.classList.add("hidden");
     pinGateView.classList.add("hidden");
     diaryView.classList.add("hidden");
-    navBoardBtn.classList.add("active");
-    navDiaryBtn.classList.remove("active");
+    setActiveNav(navBoardBtn);
     syncDrawCanvasSize();
+  }
+
+  function showMusicView() {
+    diaryUnlocked = false;
+    boardView.classList.add("hidden");
+    musicView.classList.remove("hidden");
+    pinGateView.classList.add("hidden");
+    diaryView.classList.add("hidden");
+    setActiveNav(navMusicBtn);
+    syncPlayerUI();
   }
 
   function showPinGate() {
     boardView.classList.add("hidden");
+    musicView.classList.add("hidden");
     diaryView.classList.add("hidden");
     pinGateView.classList.remove("hidden");
-    navBoardBtn.classList.remove("active");
-    navDiaryBtn.classList.add("active");
+    setActiveNav(navDiaryBtn);
 
     const savedPin = localStorage.getItem(PIN_KEY);
     pinInput.value = "";
@@ -956,15 +1319,16 @@
       return;
     }
     boardView.classList.add("hidden");
+    musicView.classList.add("hidden");
     pinGateView.classList.add("hidden");
     diaryView.classList.remove("hidden");
-    navBoardBtn.classList.remove("active");
-    navDiaryBtn.classList.add("active");
+    setActiveNav(navDiaryBtn);
     renderPlans();
     renderEntries();
   }
 
   navBoardBtn.addEventListener("click", showBoardView);
+  if (navMusicBtn) navMusicBtn.addEventListener("click", showMusicView);
   navDiaryBtn.addEventListener("click", function () {
     diaryUnlocked = false;
     showPinGate();
