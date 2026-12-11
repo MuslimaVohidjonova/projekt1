@@ -104,11 +104,25 @@ body {
 .nav,
 .atmosphere-controls,
 .header-actions,
-.lang-bar {
+.lang-bar,
+.music-widget {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
   align-items: center;
+}
+
+.music-track-badge {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--soft-pill);
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+  color: var(--text);
 }
 
 .lang-btn {
@@ -381,28 +395,8 @@ button.secondary-btn.active-tool {
   border-radius: 14px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   cursor: grab;
-  max-width: 240px;
+  max-width: 230px;
   word-wrap: break-word;
-}
-
-.audio-sticker-row {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.audio-play-mini {
-  padding: 5px 10px;
-  border-radius: 999px;
-  font-size: 0.85rem;
-}
-
-.audio-sticker-name {
-  font-size: 0.85rem;
-  font-weight: 600;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 .board-item img,
@@ -632,7 +626,7 @@ button.secondary-btn.active-tool {
     touch-action: none;
   }
   .board-item {
-    max-width: 185px;
+    max-width: 175px;
     font-size: 0.9rem;
   }
   .board-item img,
