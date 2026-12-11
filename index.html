@@ -22,8 +22,12 @@
         <option value="sky" data-i18n="themeSky">☁️ Baby Blue Sky</option>
       </select>
 
-      <input type="file" id="audioPickInput" accept="audio/*" class="file-input-hidden">
-      <button type="button" class="secondary-btn" id="musicPickBtn" data-i18n="musicBtn">🎵 Музыка</button>
+      <div class="music-widget">
+        <input type="file" id="audioFileInput" accept="audio/*" class="file-input-hidden">
+        <button type="button" class="secondary-btn" id="musicPickBtn" data-i18n="musicBtn">🎵 Музыка</button>
+        <button type="button" class="secondary-btn hidden" id="musicToggleBtn" title="Играть / Пауза">▶️</button>
+        <span id="musicTrackName" class="music-track-badge hidden"></span>
+      </div>
 
       <button type="button" id="nightDraftBtn" data-i18n="nightOff">🌙 Ночной черновик</button>
     </div>
@@ -44,7 +48,7 @@
     <section id="boardView">
       <section class="card">
         <h1 data-i18n="boardTitle">Доска настроения</h1>
-        <p class="subtitle" data-i18n="boardSubtitle">Добавляй заметки, фото, видео и музыку, рисуй на холсте и отправляй готовый момент в дневник.</p>
+        <p class="subtitle" data-i18n="boardSubtitle">Добавляй заметки, фото и видео из галереи, рисуй на холсте и отправляй готовый момент в дневник.</p>
 
         <div class="controls-row">
           <input type="text" id="noteInput" placeholder="Напиши мысль или цитату..." data-i18n-placeholder="notePlaceholder">
@@ -119,6 +123,7 @@
           </div>
         </div>
 
+        <!-- Выдвижной блок планов -->
         <div id="planBox" class="collapsible-box">
           <h3 data-i18n="plansHeading">Мои планы</h3>
           <form id="addPlanForm" class="controls-row">
@@ -128,6 +133,7 @@
           <ul id="planList" class="plan-list"></ul>
         </div>
 
+        <!-- Выдвижной блок смены ПИН-кода -->
         <div id="changePinBox" class="collapsible-box">
           <h3 data-i18n="changePinHeading">Смена ПИН-кода</h3>
           <form id="changePinForm" class="stack-form">
@@ -138,6 +144,7 @@
           </form>
         </div>
 
+        <!-- Форма новой записи -->
         <form id="newEntryForm" class="stack-form entry-form">
           <h3 data-i18n="newEntryHeading">Новая запись</h3>
           <input type="text" id="entryTitleInput" placeholder="Заголовок записи..." data-i18n-placeholder="entryTitlePlaceholder" required>
@@ -146,6 +153,7 @@
         </form>
       </section>
 
+      <!-- Список записей -->
       <div id="entriesList" class="entries-list"></div>
     </section>
   </main>
@@ -191,12 +199,12 @@
     </div>
   </div>
 
-  <!-- МОДАЛЬНОЕ ОКНО ЗАПРОСА РАЗРЕШЕНИЯ НА ГАЛЕРЕЮ -->
+  <!-- МОДАЛЬНОЕ ОКНО ЗАПРОСА РАЗРЕШЕНИЯ НА ГАЛЕРЕЮ / АУДИОФАЙЛЫ -->
   <div id="mediaPermissionModal" class="modal-backdrop" aria-hidden="true">
     <div class="modal-window permission-card">
-      <div class="permission-badge" data-i18n="permBadge">📱 Доступ к галерее</div>
-      <h3 data-i18n="permTitle">Разрешить доступ к фото и видео?</h3>
-      <p class="subtitle" data-i18n="permDesc">
+      <div class="permission-badge" id="permBadgeEl" data-i18n="permBadge">📱 Доступ к галерее</div>
+      <h3 id="permTitleEl" data-i18n="permTitle">Разрешить доступ к фото и видео?</h3>
+      <p class="subtitle" id="permDescEl" data-i18n="permDesc">
         Сайт откроет галерею или файлы твоего устройства, чтобы ты могла добавить выбранное фото или короткое видео на доску настроения.
       </p>
       <div class="permission-actions">
