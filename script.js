@@ -8,12 +8,10 @@
   const ENTRIES_KEY = "mood_diary_entries_v1";
   const PLANS_KEY = "mood_diary_plans_v1";
   const MEDIA_PERM_KEY = "mood_diary_media_permission";
-  const AUDIO_PERM_KEY = "mood_diary_audio_permission";
 
   const TRANSLATIONS = {
     ru: {
       navBoard: "Доска настроения",
-      navMusic: "Музыка",
       navDiary: "Дневник",
       themeLabel: "Тема оформления",
       langLabel: "Язык сайта",
@@ -23,23 +21,10 @@
       themePeach: "🍑 Peach Sorbet",
       themeSky: "☁️ Baby Blue Sky",
       musicBtn: "🎵 Музыка",
-      musicAppTitle: "Музыка",
-      musicAppSubtitle: "Добавляй треки со своего устройства, собирай плейлист и слушай под настроение.",
-      musicAddTracksBtn: "➕ Добавить треки",
-      musicNoTrack: "Трек не выбран",
-      playBtn: "▶️ Играть",
-      pauseBtn: "⏸️ Пауза",
-      shuffleBtn: "🔀",
-      repeatBtn: "🔁",
-      seekLabel: "Перемотка трека",
-      volumeLabel: "🔊",
-      playlistHeading: "Плейлист",
-      clearPlaylistBtn: "Очистить список",
-      emptyPlaylist: "Плейлист пока пуст — нажми «Добавить треки», чтобы выбрать музыку с устройства.",
       nightOff: "🌙 Ночной черновик",
       nightOn: "🌙 Ночь: вкл",
       boardTitle: "Доска настроения",
-      boardSubtitle: "Добавляй заметки, фото и видео из галереи, рисуй на холсте и отправляй готовый момент в дневник.",
+      boardSubtitle: "Добавляй заметки, фото, видео и музыку, рисуй на холсте и отправляй готовый момент в дневник.",
       notePlaceholder: "Напиши мысль или цитату...",
       addNoteBtn: "✍️ + Заметка",
       addNoteShort: "+ Заметка",
@@ -99,19 +84,16 @@
       permBadge: "📱 Доступ к галерее",
       permTitle: "Разрешить доступ к фото и видео?",
       permDesc: "Сайт откроет галерею или файлы твоего устройства, чтобы ты могла добавить выбранное фото или короткое видео на доску настроения.",
-      audioPermBadge: "🎵 Доступ к музыке",
-      audioPermTitle: "Разрешить доступ к твоим аудиофайлам?",
-      audioPermDesc: "Сайт откроет аудиофайлы твоего устройства, чтобы ты могла выбрать свой звук или музыку для воспроизведения.",
       permDeny: "Не разрешать",
       permAllow: "Разрешить",
       notesPrefix: "Мысли и цитаты: ",
       photosCount: "Фото из галереи на холсте: ",
       videosCount: "Видео из галереи на холсте: ",
+      audioCount: "Аудиофайлов на холсте: ",
       hasSketch: "Есть рисунок с холста."
     },
     en: {
       navBoard: "Mood Board",
-      navMusic: "Music",
       navDiary: "Diary",
       themeLabel: "Theme",
       langLabel: "Site language",
@@ -121,23 +103,10 @@
       themePeach: "🍑 Peach Sorbet",
       themeSky: "☁️ Baby Blue Sky",
       musicBtn: "🎵 Music",
-      musicAppTitle: "Music",
-      musicAppSubtitle: "Add tracks from your device, build your playlist, and listen to match your mood.",
-      musicAddTracksBtn: "➕ Add tracks",
-      musicNoTrack: "No track selected",
-      playBtn: "▶️ Play",
-      pauseBtn: "⏸️ Pause",
-      shuffleBtn: "🔀",
-      repeatBtn: "🔁",
-      seekLabel: "Seek track",
-      volumeLabel: "🔊",
-      playlistHeading: "Playlist",
-      clearPlaylistBtn: "Clear list",
-      emptyPlaylist: "Playlist is empty — tap «Add tracks» to pick audio from your device.",
       nightOff: "🌙 Night draft",
       nightOn: "🌙 Night: on",
       boardTitle: "Mood Board",
-      boardSubtitle: "Add notes, photos, and videos from your gallery, draw on the canvas, and send your moment to the diary.",
+      boardSubtitle: "Add notes, photos, videos, and music, draw on the canvas, and send your moment to the diary.",
       notePlaceholder: "Write a thought or quote...",
       addNoteBtn: "✍️ + Note",
       addNoteShort: "+ Note",
@@ -197,505 +166,13 @@
       permBadge: "📱 Gallery Access",
       permTitle: "Allow access to photos and videos?",
       permDesc: "The site will open your device gallery or files so you can add a selected photo or short video to the mood board.",
-      audioPermBadge: "🎵 Audio Access",
-      audioPermTitle: "Allow access to your audio files?",
-      audioPermDesc: "The site will open audio files on your device so you can pick your own sound or music to play.",
       permDeny: "Don't allow",
       permAllow: "Allow",
       notesPrefix: "Thoughts & quotes: ",
       photosCount: "Gallery photos on canvas: ",
       videosCount: "Gallery videos on canvas: ",
+      audioCount: "Audio tracks on canvas: ",
       hasSketch: "Includes a canvas drawing."
-    },
-    uz: {
-      navBoard: "Kayfiyat taxtasi",
-      navMusic: "Musiqa",
-      navDiary: "Kundalik",
-      themeLabel: "Mavzu",
-      langLabel: "Sayt tili",
-      themeCoquette: "🎀 Coquette Pink",
-      themeLavender: "🪻 Lavender Dream",
-      themeMatcha: "🍵 Matcha Milk",
-      themePeach: "🍑 Peach Sorbet",
-      themeSky: "☁️ Baby Blue Sky",
-      musicBtn: "🎵 Musiqa",
-      musicAppTitle: "Musiqa",
-      musicAppSubtitle: "Qurilmadan treklar qo'shing, pleylist tuzing va kayfiyatga mos tinglang.",
-      musicAddTracksBtn: "➕ Trek qo'shish",
-      musicNoTrack: "Trek tanlanmagan",
-      playBtn: "▶️ Ijro",
-      pauseBtn: "⏸️ Pauza",
-      shuffleBtn: "🔀",
-      repeatBtn: "🔁",
-      seekLabel: "Trekni o'tkazish",
-      volumeLabel: "🔊",
-      playlistHeading: "Pleylist",
-      clearPlaylistBtn: "Ro'yxatni tozalash",
-      emptyPlaylist: "Pleylist bo'sh — qurilmadan audio tanlash uchun «Trek qo'shish»ni bosing.",
-      nightOff: "🌙 Tungi qoralama",
-      nightOn: "🌙 Tun: yoqiq",
-      boardTitle: "Kayfiyat taxtasi",
-      boardSubtitle: "Galereyadan rasm, video va eslatmalar qo'shing, chizing va lahzani kundalikka yuboring.",
-      notePlaceholder: "Fikr yoki iqtibos yozing...",
-      addNoteBtn: "✍️ + Eslatma",
-      addNoteShort: "+ Eslatma",
-      pickMedia: "Rasm yoki video tanlash",
-      addMediaBtn: "✨ Taxtaga qo'shish",
-      addShort: "✨ Qo'shish",
-      drawOff: "✏️ Chizish",
-      drawOn: "✏️ Chizish: yoqiq",
-      eraserBtn: "🧼 O'chirg'ich",
-      fillBtn: "🪣 Bo'yash",
-      colorTitle: "Mo'yqalam rangi",
-      colorLabel: "Rang:",
-      sizeTitle: "Chiziq va o'chirg'ich qalinligi",
-      sizeLabel: "Qalinlik:",
-      clearDrawingBtn: "🗑️ Chizmani o'chirish",
-      sendToDiaryBtn: "💌 Kundalikka yuborish",
-      clearBoardBtn: "Taxtani tozalash",
-      pinLoginTitle: "Kundalikka kirish",
-      pinLoginSubtitle: "Yozuvlarni ochish uchun PIN-kodni kiriting.",
-      pinCreateTitle: "Kundalik uchun PIN-kod yarating",
-      pinCreateSubtitle: "U har kirishda yozuvlaringizni himoya qiladi.",
-      pinPlaceholder: "PIN-kodni kiriting (kamida 4 belgi)",
-      pinConfirmPlaceholder: "PIN-kodni takrorlang",
-      pinOpenBtn: "Kundalikni ochish",
-      pinCreateBtn: "PIN yaratish va kirish",
-      pinShortErr: "PIN-kod kamida 4 belgidan iborat bo'lishi kerak.",
-      pinMismatchErr: "PIN-kodlar mos kelmadi.",
-      pinWrongErr: "PIN-kod noto'g'ri. Qayta urinib ko'ring.",
-      diaryTitle: "Mening kundaligim",
-      diarySubtitle: "Shaxsiy yozuvlar, taxta lahzalari va rejalaringiz.",
-      plansBtn: "📝 Rejalar",
-      changePinBtn: "🔑 PINni o'zgartirish",
-      logoutBtn: "🔒 Chiqish",
-      plansHeading: "Mening rejalarim",
-      planPlaceholder: "Yangi reja qo'shish...",
-      addPlanBtn: "+ Qo'shish",
-      noPlans: "Hozircha rejalar yo'q — birinchisini yuqorida qo'shing.",
-      changePinHeading: "PIN-kodni o'zgartirish",
-      oldPinPlaceholder: "Joriy PIN-kod",
-      newPinPlaceholder: "Yangi PIN-kod (kamida 4 belgi)",
-      saveNewPinBtn: "Yangi PINni saqlash",
-      oldPinWrong: "Joriy PIN-kod noto'g'ri kiritildi.",
-      newPinShort: "Yangi PIN-kod kamida 4 belgidan iborat bo'lishi kerak.",
-      pinUpdated: "PIN-kod muvaffaqiyatli yangilandi!",
-      newEntryHeading: "Yangi yozuv",
-      entryTitlePlaceholder: "Yozuv sarlavhasi...",
-      entryBodyPlaceholder: "Bugun nimalar haqida o'ylayapsiz?...",
-      saveEntryBtn: "Yozuvni saqlash",
-      noEntries: "Kundalik hozircha bo'sh. Birinchi yozuvni yozing yoki taxtadan lahza yuboring.",
-      openMomentBtn: "🖼️ Lahzani ochish",
-      deleteBtn: "O'chirish",
-      momentTitle: "Kayfiyat taxtasidagi lahza",
-      editBtn: "✏️ Tahrirlash",
-      cancelBtn: "Bekor qilish",
-      momentDescPlaceholder: "Lahza tavsifi...",
-      saveChangesBtn: "💾 O'zgarishlarni saqlash",
-      permBadge: "📱 Galereyaga ruxsat",
-      permTitle: "Rasm va videolarga ruxsat berasizmi?",
-      permDesc: "Sayt qurilmadagi galereya yoki fayllarni ochadi, toki tanlangan rasm yoki qisqa videoni taxtaga qo'sha olasiz.",
-      audioPermBadge: "🎵 Audioga ruxsat",
-      audioPermTitle: "Audio fayllarga ruxsat berasizmi?",
-      audioPermDesc: "Sayt qurilmadagi audio fayllarni ochadi, toki o'z musiqangiz yoki ovozingizni qo'sha olasiz.",
-      permDeny: "Ruxsat bermaslik",
-      permAllow: "Ruxsat berish",
-      notesPrefix: "Fikrlar va iqtiboslar: ",
-      photosCount: "Taxtadagi galereya rasmlari: ",
-      videosCount: "Taxtadagi galereya videolari: ",
-      hasSketch: "Taxta chizmasi mavjud."
-    },
-    zh: {
-      navBoard: "心情板",
-      navMusic: "音乐",
-      navDiary: "日记",
-      themeLabel: "主题",
-      langLabel: "网站语言",
-      themeCoquette: "🎀 Coquette Pink",
-      themeLavender: "🪻 Lavender Dream",
-      themeMatcha: "🍵 Matcha Milk",
-      themePeach: "🍑 Peach Sorbet",
-      themeSky: "☁️ Baby Blue Sky",
-      musicBtn: "🎵 音乐",
-      musicAppTitle: "音乐",
-      musicAppSubtitle: "从设备添加音频，创建播放列表，伴随心情聆听。",
-      musicAddTracksBtn: "➕ 添加曲目",
-      musicNoTrack: "未选择曲目",
-      playBtn: "▶️ 播放",
-      pauseBtn: "⏸️ 暂停",
-      shuffleBtn: "🔀",
-      repeatBtn: "🔁",
-      seekLabel: "播放进度",
-      volumeLabel: "🔊",
-      playlistHeading: "播放列表",
-      clearPlaylistBtn: "清空列表",
-      emptyPlaylist: "播放列表为空——点击“添加曲目”从设备选择音频。",
-      nightOff: "🌙 夜间草稿",
-      nightOn: "🌙 夜间：开启",
-      boardTitle: "心情板",
-      boardSubtitle: "添加便签、相册图片和视频，在画布上涂鸦，并将瞬间发送到日记。",
-      notePlaceholder: "写下一句话或灵感...",
-      addNoteBtn: "✍️ + 便签",
-      addNoteShort: "+ 便签",
-      pickMedia: "选择图片或视频",
-      addMediaBtn: "✨ 添加到画布",
-      addShort: "✨ 添加",
-      drawOff: "✏️ 绘画",
-      drawOn: "✏️ 绘画：开启",
-      eraserBtn: "🧼 橡皮擦",
-      fillBtn: "🪣 填充",
-      colorTitle: "画笔颜色",
-      colorLabel: "颜色：",
-      sizeTitle: "画笔和橡皮擦粗细",
-      sizeLabel: "粗细：",
-      clearDrawingBtn: "🗑️ 清除涂鸦",
-      sendToDiaryBtn: "💌 发送到日记",
-      clearBoardBtn: "清空画布",
-      pinLoginTitle: "登录私人日记",
-      pinLoginSubtitle: "输入 PIN 码以查看你的日记。",
-      pinCreateTitle: "为你的日记设置 PIN 码",
-      pinCreateSubtitle: "每次进入时它将保护你的内容。",
-      pinPlaceholder: "输入 PIN 码（至少 4 位）",
-      pinConfirmPlaceholder: "再次输入 PIN 码",
-      pinOpenBtn: "打开日记",
-      pinCreateBtn: "创建 PIN 并进入",
-      pinShortErr: "PIN 码至少需要 4 个字符。",
-      pinMismatchErr: "两次输入的 PIN 码不一致。",
-      pinWrongErr: "PIN 码错误，请重试。",
-      diaryTitle: "我的日记",
-      diarySubtitle: "私人记录、心情板瞬间和你的计划。",
-      plansBtn: "📝 计划",
-      changePinBtn: "🔑 修改 PIN",
-      logoutBtn: "🔒 锁定",
-      plansHeading: "我的计划",
-      planPlaceholder: "添加新计划...",
-      addPlanBtn: "+ 添加",
-      noPlans: "还没有计划——在上方添加第一条吧。",
-      changePinHeading: "修改 PIN 码",
-      oldPinPlaceholder: "当前 PIN 码",
-      newPinPlaceholder: "新 PIN 码（至少 4 位）",
-      saveNewPinBtn: "保存新 PIN",
-      oldPinWrong: "当前 PIN 码不正确。",
-      newPinShort: "新 PIN 码至少需要 4 个字符。",
-      pinUpdated: "PIN 码已成功更新！",
-      newEntryHeading: "新日记",
-      entryTitlePlaceholder: "日记标题...",
-      entryBodyPlaceholder: "今天在想什么？...",
-      saveEntryBtn: "保存日记",
-      noEntries: "日记里还没有内容。写下第一篇日记，或从心情板发送一个瞬间。",
-      openMomentBtn: "🖼️ 查看瞬间",
-      deleteBtn: "删除",
-      momentTitle: "心情板瞬间",
-      editBtn: "✏️ 编辑",
-      cancelBtn: "取消",
-      momentDescPlaceholder: "瞬间描述...",
-      saveChangesBtn: "💾 保存更改",
-      permBadge: "📱 相册访问",
-      permTitle: "允许访问照片和视频吗？",
-      permDesc: "网站将打开你设备的相册或文件，方便你将照片或短视频添加到心情板。",
-      audioPermBadge: "🎵 音频访问",
-      audioPermTitle: "允许访问你的音频文件吗？",
-      audioPermDesc: "网站将打开你设备上的音频文件，方便你选择自己的音乐或声音播放。",
-      permDeny: "不允许",
-      permAllow: "允许",
-      notesPrefix: "想法与摘录：",
-      photosCount: "画布上的相册照片：",
-      videosCount: "画布上的相册视频：",
-      hasSketch: "包含画布涂鸦。"
-    },
-    ko: {
-      navBoard: "무드보드",
-      navMusic: "음악",
-      navDiary: "일기",
-      themeLabel: "테마",
-      langLabel: "사이트 언어",
-      themeCoquette: "🎀 Coquette Pink",
-      themeLavender: "🪻 Lavender Dream",
-      themeMatcha: "🍵 Matcha Milk",
-      themePeach: "🍑 Peach Sorbet",
-      themeSky: "☁️ Baby Blue Sky",
-      musicBtn: "🎵 음악",
-      musicAppTitle: "음악",
-      musicAppSubtitle: "기기의 트랙을 추가하고 플레이리스트를 만들어 기분에 맞게 감상하세요.",
-      musicAddTracksBtn: "➕ 트랙 추가",
-      musicNoTrack: "선택된 트랙 없음",
-      playBtn: "▶️ 재생",
-      pauseBtn: "⏸️ 일시정지",
-      shuffleBtn: "🔀",
-      repeatBtn: "🔁",
-      seekLabel: "재생 위치",
-      volumeLabel: "🔊",
-      playlistHeading: "플레이리스트",
-      clearPlaylistBtn: "목록 지우기",
-      emptyPlaylist: "플레이리스트가 비어 있습니다 — 기기에서 오디오를 고르려면 «트랙 추가»를 누르세요.",
-      nightOff: "🌙 야간 초안",
-      nightOn: "🌙 야간: 켜짐",
-      boardTitle: "무드보드",
-      boardSubtitle: "갤러리의 사진·동영상과 메모를 추가하고, 캔버스에 그림을 그린 뒤 일기로 보내세요.",
-      notePlaceholder: "생각이나 문장을 적어보세요...",
-      addNoteBtn: "✍️ + 메모",
-      addNoteShort: "+ 메모",
-      pickMedia: "사진 또는 동영상 선택",
-      addMediaBtn: "✨ 캔버스에 추가",
-      addShort: "✨ 추가",
-      drawOff: "✏️ 그리기",
-      drawOn: "✏️ 그리기: 켜짐",
-      eraserBtn: "🧼 지우개",
-      fillBtn: "🪣 채우기",
-      colorTitle: "브러시 색상",
-      colorLabel: "색상:",
-      sizeTitle: "브러시 및 지우개 굵기",
-      sizeLabel: "굵기:",
-      clearDrawingBtn: "🗑️ 그림 지우기",
-      sendToDiaryBtn: "💌 일기로 보내기",
-      clearBoardBtn: "캔버스 지우기",
-      pinLoginTitle: "일기장 잠금 해제",
-      pinLoginSubtitle: "기록을 열려면 PIN 번호를 입력하세요.",
-      pinCreateTitle: "일기장 PIN 번호 만들기",
-      pinCreateSubtitle: "로그인할 때마다 기록을 안전하게 보호합니다.",
-      pinPlaceholder: "PIN 입력 (4자 이상)",
-      pinConfirmPlaceholder: "PIN 다시 입력",
-      pinOpenBtn: "일기 열기",
-      pinCreateBtn: "PIN 만들고 시작",
-      pinShortErr: "PIN은 4자 이상이어야 합니다.",
-      pinMismatchErr: "PIN 번호가 일치하지 않습니다.",
-      pinWrongErr: "잘못된 PIN 번호입니다. 다시 시도하세요.",
-      diaryTitle: "내 일기",
-      diarySubtitle: "개인 기록, 보드 순간, 그리고 내 계획.",
-      plansBtn: "📝 계획",
-      changePinBtn: "🔑 PIN 변경",
-      logoutBtn: "🔒 잠그기",
-      plansHeading: "내 계획",
-      planPlaceholder: "새 계획 추가...",
-      addPlanBtn: "+ 추가",
-      noPlans: "아직 계획이 없어요 — 위에서 첫 계획을 추가해보세요.",
-      changePinHeading: "PIN 번호 변경",
-      oldPinPlaceholder: "현재 PIN 번호",
-      newPinPlaceholder: "새 PIN 번호 (4자 이상)",
-      saveNewPinBtn: "새 PIN 저장",
-      oldPinWrong: "현재 PIN 번호가 올바르지 않습니다.",
-      newPinShort: "새 PIN은 4자 이상이어야 합니다.",
-      pinUpdated: "PIN 번호가 변경되었습니다!",
-      newEntryHeading: "새 일기 쓰기",
-      entryTitlePlaceholder: "제목...",
-      entryBodyPlaceholder: "오늘 어떤 생각이 드나요?...",
-      saveEntryBtn: "일기 저장",
-      noEntries: "아직 일기가 없습니다. 첫 일기를 쓰거나 무드보드에서 순간을 보내보세요.",
-      openMomentBtn: "🖼️ 순간 보기",
-      deleteBtn: "삭제",
-      momentTitle: "무드보드 순간",
-      editBtn: "✏️ 수정",
-      cancelBtn: "취소",
-      momentDescPlaceholder: "순간 설명...",
-      saveChangesBtn: "💾 변경사항 저장",
-      permBadge: "📱 갤러리 접근",
-      permTitle: "사진 및 동영상 접근을 허용할까요?",
-      permDesc: "선택한 사진이나 짧은 동영상을 무드보드에 추가할 수 있도록 기기 갤러리 또는 파일을 엽니다.",
-      audioPermBadge: "🎵 오디오 접근",
-      audioPermTitle: "오디오 파일 접근을 허용할까요?",
-      audioPermDesc: "나만의 음악이나 소리를 선택해 재생할 수 있도록 기기의 오디오 파일을 엽니다.",
-      permDeny: "허용 안 함",
-      permAllow: "허용",
-      notesPrefix: "생각과 문장: ",
-      photosCount: "캔버스 갤러리 사진: ",
-      videosCount: "캔버스 갤러리 동영상: ",
-      hasSketch: "캔버스 그림이 포함되어 있습니다."
-    },
-    de: {
-      navBoard: "Moodboard",
-      navMusic: "Musik",
-      navDiary: "Tagebuch",
-      themeLabel: "Design",
-      langLabel: "Seitensprache",
-      themeCoquette: "🎀 Coquette Pink",
-      themeLavender: "🪻 Lavender Dream",
-      themeMatcha: "🍵 Matcha Milk",
-      themePeach: "🍑 Peach Sorbet",
-      themeSky: "☁️ Baby Blue Sky",
-      musicBtn: "🎵 Musik",
-      musicAppTitle: "Musik",
-      musicAppSubtitle: "Füge Titel von deinem Gerät hinzu, erstelle eine Playlist und höre passend zur Stimmung.",
-      musicAddTracksBtn: "➕ Titel hinzufügen",
-      musicNoTrack: "Kein Titel gewählt",
-      playBtn: "▶️ Abspielen",
-      pauseBtn: "⏸️ Pause",
-      shuffleBtn: "🔀",
-      repeatBtn: "🔁",
-      seekLabel: "Position",
-      volumeLabel: "🔊",
-      playlistHeading: "Playlist",
-      clearPlaylistBtn: "Liste leeren",
-      emptyPlaylist: "Playlist ist leer — tippe auf «Titel hinzufügen», um Audio vom Gerät zu wählen.",
-      nightOff: "🌙 Nacht-Entwurf",
-      nightOn: "🌙 Nacht: an",
-      boardTitle: "Moodboard",
-      boardSubtitle: "Füge Notizen, Fotos und Videos aus der Galerie hinzu, male auf der Leinwand und sende den Moment ins Tagebuch.",
-      notePlaceholder: "Schreibe einen Gedanken oder ein Zitat...",
-      addNoteBtn: "✍️ + Notiz",
-      addNoteShort: "+ Notiz",
-      pickMedia: "Foto oder Video wählen",
-      addMediaBtn: "✨ Zur Leinwand",
-      addShort: "✨ Hinzufügen",
-      drawOff: "✏️ Malen",
-      drawOn: "✏️ Malen: an",
-      eraserBtn: "🧼 Radierer",
-      fillBtn: "🪣 Füllen",
-      colorTitle: "Pinsel-Farbe",
-      colorLabel: "Farbe:",
-      sizeTitle: "Pinsel- & Radierer-Stärke",
-      sizeLabel: "Stärke:",
-      clearDrawingBtn: "🗑️ Zeichnung löschen",
-      sendToDiaryBtn: "💌 Ins Tagebuch senden",
-      clearBoardBtn: "Leinwand leeren",
-      pinLoginTitle: "Tagebuch-Login",
-      pinLoginSubtitle: "Gib deine PIN ein, um deine Einträge zu öffnen.",
-      pinCreateTitle: "Erstelle eine PIN für dein Tagebuch",
-      pinCreateSubtitle: "Sie schützt deine Einträge bei jedem Öffnen.",
-      pinPlaceholder: "PIN eingeben (mind. 4 Zeichen)",
-      pinConfirmPlaceholder: "PIN wiederholen",
-      pinOpenBtn: "Tagebuch öffnen",
-      pinCreateBtn: "PIN erstellen & öffnen",
-      pinShortErr: "Die PIN muss mindestens 4 Zeichen lang sein.",
-      pinMismatchErr: "Die PINs stimmen nicht überein.",
-      pinWrongErr: "Falsche PIN. Bitte versuche es erneut.",
-      diaryTitle: "Mein Tagebuch",
-      diarySubtitle: "Persönliche Einträge, Board-Momente und deine Pläne.",
-      plansBtn: "📝 Pläne",
-      changePinBtn: "🔑 PIN ändern",
-      logoutBtn: "🔒 Sperren",
-      plansHeading: "Meine Pläne",
-      planPlaceholder: "Neuen Plan hinzufügen...",
-      addPlanBtn: "+ Hinzufügen",
-      noPlans: "Noch keine Pläne — füge oben den ersten hinzu.",
-      changePinHeading: "PIN ändern",
-      oldPinPlaceholder: "Aktuelle PIN",
-      newPinPlaceholder: "Neue PIN (mind. 4 Zeichen)",
-      saveNewPinBtn: "Neue PIN speichern",
-      oldPinWrong: "Die aktuelle PIN ist falsch.",
-      newPinShort: "Die neue PIN muss mindestens 4 Zeichen lang sein.",
-      pinUpdated: "PIN erfolgreich aktualisiert!",
-      newEntryHeading: "Neuer Eintrag",
-      entryTitlePlaceholder: "Titel des Eintrags...",
-      entryBodyPlaceholder: "Worüber denkst du heute nach?...",
-      saveEntryBtn: "Eintrag speichern",
-      noEntries: "Dein Tagebuch ist noch leer. Schreibe den ersten Eintrag oder sende einen Moment vom Moodboard.",
-      openMomentBtn: "🖼️ Moment öffnen",
-      deleteBtn: "Löschen",
-      momentTitle: "Moodboard-Moment",
-      editBtn: "✏️ Bearbeiten",
-      cancelBtn: "Abbrechen",
-      momentDescPlaceholder: "Beschreibung des Moments...",
-      saveChangesBtn: "💾 Änderungen speichern",
-      permBadge: "📱 Galeriezugriff",
-      permTitle: "Zugriff auf Fotos und Videos erlauben?",
-      permDesc: "Die Seite öffnet die Galerie oder Dateien deines Geräts, damit du ein Foto oder kurzes Video hinzufügen kannst.",
-      audioPermBadge: "🎵 Audiozugriff",
-      audioPermTitle: "Zugriff auf deine Audiodateien erlauben?",
-      audioPermDesc: "Die Seite öffnet Audiodateien auf deinem Gerät, damit du eigene Musik oder Klänge abspielen kannst.",
-      permDeny: "Nicht erlauben",
-      permAllow: "Erlauben",
-      notesPrefix: "Gedanken & Zitate: ",
-      photosCount: "Galeriefotos auf der Leinwand: ",
-      videosCount: "Galerievideos auf der Leinwand: ",
-      hasSketch: "Enthält eine Zeichnung."
-    },
-    es: {
-      navBoard: "Tablero de ánimo",
-      navMusic: "Música",
-      navDiary: "Diario",
-      themeLabel: "Tema",
-      langLabel: "Idioma del sitio",
-      themeCoquette: "🎀 Coquette Pink",
-      themeLavender: "🪻 Lavender Dream",
-      themeMatcha: "🍵 Matcha Milk",
-      themePeach: "🍑 Peach Sorbet",
-      themeSky: "☁️ Baby Blue Sky",
-      musicBtn: "🎵 Música",
-      musicAppTitle: "Música",
-      musicAppSubtitle: "Añade pistas desde tu dispositivo, arma tu lista y escucha según tu ánimo.",
-      musicAddTracksBtn: "➕ Añadir pistas",
-      musicNoTrack: "Sin pista seleccionada",
-      playBtn: "▶️ Reproducir",
-      pauseBtn: "⏸️ Pausa",
-      shuffleBtn: "🔀",
-      repeatBtn: "🔁",
-      seekLabel: "Posición",
-      volumeLabel: "🔊",
-      playlistHeading: "Lista de reproducción",
-      clearPlaylistBtn: "Vaciar lista",
-      emptyPlaylist: "La lista está vacía — pulsa «Añadir pistas» para elegir audio de tu dispositivo.",
-      nightOff: "🌙 Borrador nocturno",
-      nightOn: "🌙 Noche: activa",
-      boardTitle: "Tablero de ánimo",
-      boardSubtitle: "Añade notas, fotos y videos de tu galería, dibuja en el lienzo y envía el momento a tu diario.",
-      notePlaceholder: "Escribe un pensamiento o cita...",
-      addNoteBtn: "✍️ + Nota",
-      addNoteShort: "+ Nota",
-      pickMedia: "Elegir foto o video",
-      addMediaBtn: "✨ Añadir al lienzo",
-      addShort: "✨ Añadir",
-      drawOff: "✏️ Dibujar",
-      drawOn: "✏️ Dibujando: on",
-      eraserBtn: "🧼 Borrador",
-      fillBtn: "🪣 Rellenar",
-      colorTitle: "Color del pincel",
-      colorLabel: "Color:",
-      sizeTitle: "Grosor de pincel y borrador",
-      sizeLabel: "Grosor:",
-      clearDrawingBtn: "🗑️ Borrar dibujo",
-      sendToDiaryBtn: "💌 Enviar al diario",
-      clearBoardBtn: "Limpiar lienzo",
-      pinLoginTitle: "Entrar al diario",
-      pinLoginSubtitle: "Ingresa tu PIN para abrir tus notas.",
-      pinCreateTitle: "Crea un PIN para tu diario",
-      pinCreateSubtitle: "Protegerá tus entradas cada vez que entres.",
-      pinPlaceholder: "Ingresa el PIN (mínimo 4 caracteres)",
-      pinConfirmPlaceholder: "Repite el PIN",
-      pinOpenBtn: "Abrir diario",
-      pinCreateBtn: "Crear PIN y entrar",
-      pinShortErr: "El PIN debe tener al menos 4 caracteres.",
-      pinMismatchErr: "Los PIN no coinciden.",
-      pinWrongErr: "PIN incorrecto. Inténtalo de nuevo.",
-      diaryTitle: "Mi diario",
-      diarySubtitle: "Notas personales, momentos del tablero y tus planes.",
-      plansBtn: "📝 Planes",
-      changePinBtn: "🔑 Cambiar PIN",
-      logoutBtn: "🔒 Salir",
-      plansHeading: "Mis planes",
-      planPlaceholder: "Añadir un plan nuevo...",
-      addPlanBtn: "+ Añadir",
-      noPlans: "Aún no hay planes — añade el primero arriba.",
-      changePinHeading: "Cambiar PIN",
-      oldPinPlaceholder: "PIN actual",
-      newPinPlaceholder: "Nuevo PIN (mínimo 4 caracteres)",
-      saveNewPinBtn: "Guardar nuevo PIN",
-      oldPinWrong: "El PIN actual es incorrecto.",
-      newPinShort: "El nuevo PIN debe tener al menos 4 caracteres.",
-      pinUpdated: "¡PIN actualizado con éxito!",
-      newEntryHeading: "Nueva entrada",
-      entryTitlePlaceholder: "Título de la entrada...",
-      entryBodyPlaceholder: "¿En qué piensas hoy?...",
-      saveEntryBtn: "Guardar entrada",
-      noEntries: "Tu diario está vacío. Escribe tu primera entrada o envía un momento del tablero.",
-      openMomentBtn: "🖼️ Ver momento",
-      deleteBtn: "Eliminar",
-      momentTitle: "Momento del tablero",
-      editBtn: "✏️ Editar",
-      cancelBtn: "Cancelar",
-      momentDescPlaceholder: "Descripción del momento...",
-      saveChangesBtn: "💾 Guardar cambios",
-      permBadge: "📱 Acceso a galería",
-      permTitle: "¿Permitir acceso a fotos y videos?",
-      permDesc: "El sitio abrirá la galería o archivos de tu dispositivo para añadir una foto o video corto al tablero.",
-      audioPermBadge: "🎵 Acceso a audio",
-      audioPermTitle: "¿Permitir acceso a tus archivos de audio?",
-      audioPermDesc: "El sitio abrirá los archivos de audio de tu dispositivo para reproducir tu propia música o sonido.",
-      permDeny: "No permitir",
-      permAllow: "Permitir",
-      notesPrefix: "Pensamientos y citas: ",
-      photosCount: "Fotos de galería en el lienzo: ",
-      videosCount: "Videos de galería en el lienzo: ",
-      hasSketch: "Incluye un dibujo del lienzo."
     }
   };
 
@@ -708,172 +185,69 @@
   }
 
   let diaryUnlocked = false;
-  let pendingFileInput = null;
-  let pendingPermKind = "media";
+  let pendingMediaInput = null;
   let drawingEnabled = false;
   let eraserEnabled = false;
 
-  // Состояние приложения «Музыка»
-  const playlist = [];
-  let currentTrackIdx = -1;
-  let shuffleEnabled = false;
-  let repeatEnabled = false;
-  const userAudioPlayer = new Audio();
-  userAudioPlayer.volume = 0.8;
+  // Общий плеер для аудиокарточек на доске и в моментах дневника
+  const sharedAudio = new Audio();
+  let activeAudioBtn = null;
 
-  const boardView = document.getElementById("boardView");
-  const musicView = document.getElementById("musicView");
-  const pinGateView = document.getElementById("pinGateView");
-  const diaryView = document.getElementById("diaryView");
-  const navBoardBtn = document.getElementById("navBoardBtn");
-  const navMusicBtn = document.getElementById("navMusicBtn");
-  const navDiaryBtn = document.getElementById("navDiaryBtn");
-
-  const playerCurrentTitle = document.getElementById("playerCurrentTitle");
-  const playerTimeLabel = document.getElementById("playerTimeLabel");
-  const playerSeekInput = document.getElementById("playerSeekInput");
-  const playerPlayPauseBtn = document.getElementById("playerPlayPauseBtn");
-  const playerDisc = document.getElementById("playerDisc");
-  const musicPlaylistEl = document.getElementById("musicPlaylist");
-  const musicToggleBtn = document.getElementById("musicToggleBtn");
-  const musicTrackName = document.getElementById("musicTrackName");
-
-  function formatDuration(sec) {
-    if (!isFinite(sec) || sec < 0) return "00:00";
-    const total = Math.floor(sec);
-    const m = Math.floor(total / 60);
-    const s = total % 60;
-    return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+  function stopSharedAudio() {
+    sharedAudio.pause();
+    if (activeAudioBtn) {
+      activeAudioBtn.textContent = "▶️";
+      activeAudioBtn = null;
+    }
   }
 
-  function renderPlaylist() {
-    if (!musicPlaylistEl) return;
-    musicPlaylistEl.innerHTML = "";
-
-    if (!playlist.length) {
-      const empty = document.createElement("li");
-      empty.className = "subtitle";
-      empty.textContent = t("emptyPlaylist");
-      musicPlaylistEl.appendChild(empty);
+  function toggleCardAudio(src, btnEl) {
+    if (!src) return;
+    if (activeAudioBtn === btnEl && !sharedAudio.paused) {
+      stopSharedAudio();
       return;
     }
-
-    playlist.forEach(function (track, idx) {
-      const li = document.createElement("li");
-      li.className = "playlist-item" + (idx === currentTrackIdx ? " active-track" : "");
-
-      const titleSpan = document.createElement("span");
-      titleSpan.className = "playlist-track-title";
-      titleSpan.textContent = (idx === currentTrackIdx ? "🎧 " : "🎵 ") + track.name;
-
-      const delBtn = document.createElement("button");
-      delBtn.type = "button";
-      delBtn.className = "secondary-btn tool-btn";
-      delBtn.textContent = "×";
-      delBtn.addEventListener("click", function (e) {
-        e.stopPropagation();
-        removeTrackAt(idx);
-      });
-
-      li.addEventListener("click", function () {
-        playTrackAt(idx, true);
-      });
-
-      li.append(titleSpan, delBtn);
-      musicPlaylistEl.appendChild(li);
+    stopSharedAudio();
+    sharedAudio.src = src;
+    activeAudioBtn = btnEl;
+    btnEl.textContent = "⏸️";
+    sharedAudio.play().catch(function () {
+      stopSharedAudio();
     });
   }
 
-  function syncPlayerUI() {
-    const activeTrack = currentTrackIdx >= 0 ? playlist[currentTrackIdx] : null;
-    const playing = Boolean(activeTrack) && !userAudioPlayer.paused;
+  sharedAudio.addEventListener("ended", stopSharedAudio);
+  sharedAudio.addEventListener("pause", function () {
+    if (activeAudioBtn) {
+      activeAudioBtn.textContent = "▶️";
+      activeAudioBtn = null;
+    }
+  });
 
-    if (playerCurrentTitle) {
-      playerCurrentTitle.textContent = activeTrack ? activeTrack.name : t("musicNoTrack");
-    }
-    if (playerPlayPauseBtn) {
-      playerPlayPauseBtn.textContent = playing ? t("pauseBtn") : t("playBtn");
-    }
-    if (playerDisc) {
-      playerDisc.classList.toggle("spinning", playing);
-    }
-    if (musicToggleBtn) {
-      musicToggleBtn.classList.toggle("hidden", !activeTrack);
-      musicToggleBtn.textContent = playing ? "⏸️" : "▶️";
-      musicToggleBtn.classList.toggle("active-tool", playing);
-    }
-    if (musicTrackName) {
-      if (activeTrack) {
-        musicTrackName.textContent = activeTrack.name;
-        musicTrackName.classList.remove("hidden");
-      } else {
-        musicTrackName.classList.add("hidden");
-      }
-    }
-    if (playerTimeLabel) {
-      playerTimeLabel.textContent = formatDuration(userAudioPlayer.currentTime) + " / " + formatDuration(userAudioPlayer.duration);
-    }
-    if (playerSeekInput && isFinite(userAudioPlayer.duration) && userAudioPlayer.duration > 0) {
-      playerSeekInput.value = String((userAudioPlayer.currentTime / userAudioPlayer.duration) * 100);
-    } else if (playerSeekInput) {
-      playerSeekInput.value = "0";
-    }
-    renderPlaylist();
-  }
+  const boardView = document.getElementById("boardView");
+  const pinGateView = document.getElementById("pinGateView");
+  const diaryView = document.getElementById("diaryView");
+  const navBoardBtn = document.getElementById("navBoardBtn");
+  const navDiaryBtn = document.getElementById("navDiaryBtn");
 
-  function playTrackAt(idx, shouldPlay) {
-    if (idx < 0 || idx >= playlist.length) {
-      currentTrackIdx = -1;
-      userAudioPlayer.pause();
-      userAudioPlayer.removeAttribute("src");
-      syncPlayerUI();
-      return;
-    }
-    currentTrackIdx = idx;
-    userAudioPlayer.src = playlist[idx].url;
-    userAudioPlayer.loop = repeatEnabled;
-    if (shouldPlay) {
-      userAudioPlayer.play().then(syncPlayerUI).catch(syncPlayerUI);
-    }
-    syncPlayerUI();
-  }
-
-  function removeTrackAt(idx) {
-    const removed = playlist[idx];
-    if (removed && removed.url) {
-      URL.revokeObjectURL(removed.url);
-    }
-    playlist.splice(idx, 1);
-
-    if (!playlist.length) {
-      currentTrackIdx = -1;
-      userAudioPlayer.pause();
-      userAudioPlayer.removeAttribute("src");
-    } else if (idx === currentTrackIdx) {
-      const nextIdx = Math.min(idx, playlist.length - 1);
-      playTrackAt(nextIdx, !userAudioPlayer.paused);
-    } else if (idx < currentTrackIdx) {
-      currentTrackIdx -= 1;
-    }
-    syncPlayerUI();
-  }
-
-  function addFilesToPlaylist(fileList) {
-    if (!fileList || !fileList.length) return;
-    let firstAddedIdx = -1;
-    for (let i = 0; i < fileList.length; i++) {
-      const file = fileList[i];
-      if (!file) continue;
-      const url = URL.createObjectURL(file);
-      playlist.push({ name: file.name, url: url });
-      if (firstAddedIdx === -1) firstAddedIdx = playlist.length - 1;
-    }
-    if (currentTrackIdx === -1 && firstAddedIdx !== -1) {
-      playTrackAt(firstAddedIdx, true);
-    } else {
-      syncPlayerUI();
-    }
-  }
+  const toggleDrawBtn = document.getElementById("toggleDrawBtn");
+  const toggleEraserBtn = document.getElementById("toggleEraserBtn");
+  const fillCanvasBtn = document.getElementById("fillCanvasBtn");
+  const brushColorInput = document.getElementById("brushColorInput");
+  const brushSizeInput = document.getElementById("brushSizeInput");
+  const brushSizePreview = document.getElementById("brushSizePreview");
+  const brushSizeValue = document.getElementById("brushSizeValue");
+  const clearDrawingBtn = document.getElementById("clearDrawingBtn");
+  const boardContainer = document.getElementById("canvas");
+  const drawCanvas = document.getElementById("drawCanvas");
+  const itemsLayer = document.getElementById("itemsLayer");
+  const nightBtn = document.getElementById("nightDraftBtn");
+  const pinGateTitle = document.getElementById("pinGateTitle");
+  const pinGateSubtitle = document.getElementById("pinGateSubtitle");
+  const pinInput = document.getElementById("pinInput");
+  const pinConfirmInput = document.getElementById("pinConfirmInput");
+  const pinErrorText = document.getElementById("pinErrorText");
+  const pinSubmitBtn = document.getElementById("pinSubmitBtn");
 
   function applyLanguage(lang) {
     if (!TRANSLATIONS[lang]) return;
@@ -939,7 +313,6 @@
       }
     }
 
-    syncPlayerUI();
     renderPlans();
     renderEntries();
   }
@@ -950,7 +323,6 @@
     });
   });
 
-  // 1. Темы оформления
   const themeSelect = document.getElementById("themeSelect");
   const savedTheme = localStorage.getItem(THEME_KEY) || "coquette";
   document.documentElement.setAttribute("data-theme", savedTheme);
@@ -962,8 +334,6 @@
     });
   }
 
-  // 2. Ночной черновик
-  const nightBtn = document.getElementById("nightDraftBtn");
   function setNightMode(enabled) {
     document.body.classList.toggle("night-mode", enabled);
     localStorage.setItem(NIGHT_KEY, enabled ? "1" : "0");
@@ -978,26 +348,12 @@
     });
   }
 
-  // 3. Окно разрешения на доступ к фото/видео и к своим аудиофайлам
   const permModal = document.getElementById("mediaPermissionModal");
-  const permBadgeEl = document.getElementById("permBadgeEl");
-  const permTitleEl = document.getElementById("permTitleEl");
-  const permDescEl = document.getElementById("permDescEl");
   const allowPermBtn = document.getElementById("allowMediaPermissionBtn");
   const denyPermBtn = document.getElementById("denyMediaPermissionBtn");
 
-  function openPermissionModal(fileInputEl, kind) {
-    pendingFileInput = fileInputEl;
-    pendingPermKind = kind || "media";
-    if (pendingPermKind === "audio") {
-      permBadgeEl.textContent = t("audioPermBadge");
-      permTitleEl.textContent = t("audioPermTitle");
-      permDescEl.textContent = t("audioPermDesc");
-    } else {
-      permBadgeEl.textContent = t("permBadge");
-      permTitleEl.textContent = t("permTitle");
-      permDescEl.textContent = t("permDesc");
-    }
+  function openPermissionModal(fileInputEl) {
+    pendingMediaInput = fileInputEl;
     permModal.classList.add("open");
     permModal.setAttribute("aria-hidden", "false");
   }
@@ -1005,16 +361,12 @@
   function closePermissionModal() {
     permModal.classList.remove("open");
     permModal.setAttribute("aria-hidden", "true");
-    pendingFileInput = null;
+    pendingMediaInput = null;
   }
 
   allowPermBtn.addEventListener("click", function () {
-    if (pendingPermKind === "audio") {
-      localStorage.setItem(AUDIO_PERM_KEY, "granted");
-    } else {
-      localStorage.setItem(MEDIA_PERM_KEY, "granted");
-    }
-    const targetInput = pendingFileInput;
+    localStorage.setItem(MEDIA_PERM_KEY, "granted");
+    const targetInput = pendingMediaInput;
     closePermissionModal();
     if (targetInput) targetInput.click();
   });
@@ -1024,158 +376,27 @@
     if (e.target === permModal) closePermissionModal();
   });
 
-  // 4. Загрузка своих аудиофайлов и управление приложением «Музыка»
-  const audioFileInput = document.getElementById("audioFileInput");
+  // Кнопка «🎵 Музыка» открывает выбор аудиофайла на любом телефоне
   const musicPickBtn = document.getElementById("musicPickBtn");
-  const musicAppAddBtn = document.getElementById("musicAppAddBtn");
-  const playerPlayPauseBtnEl = document.getElementById("playerPlayPauseBtn");
-  const playerPrevBtn = document.getElementById("playerPrevBtn");
-  const playerNextBtn = document.getElementById("playerNextBtn");
-  const playerShuffleBtn = document.getElementById("playerShuffleBtn");
-  const playerRepeatBtn = document.getElementById("playerRepeatBtn");
-  const playerVolumeInput = document.getElementById("playerVolumeInput");
-  const playerVolumeValue = document.getElementById("playerVolumeValue");
-  const clearPlaylistBtn = document.getElementById("clearPlaylistBtn");
-
-  function triggerAudioPicker() {
-    if (localStorage.getItem(AUDIO_PERM_KEY) === "granted") {
-      audioFileInput.click();
-    } else {
-      openPermissionModal(audioFileInput, "audio");
-    }
-  }
-
-  if (musicPickBtn && audioFileInput) {
-    musicPickBtn.addEventListener("click", triggerAudioPicker);
-    audioFileInput.addEventListener("change", function () {
-      addFilesToPlaylist(audioFileInput.files);
-      audioFileInput.value = "";
+  const audioPickInput = document.getElementById("audioPickInput");
+  if (musicPickBtn && audioPickInput) {
+    musicPickBtn.addEventListener("click", function () {
+      audioPickInput.click();
+    });
+    audioPickInput.addEventListener("change", function () {
+      const file = audioPickInput.files && audioPickInput.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (ev) {
+        addItem("audio", {
+          name: file.name.replace(/\.[^/.]+$/, ""),
+          src: ev.target.result
+        });
+      };
+      reader.readAsDataURL(file);
+      audioPickInput.value = "";
     });
   }
-
-  if (musicAppAddBtn) {
-    musicAppAddBtn.addEventListener("click", triggerAudioPicker);
-  }
-
-  if (musicToggleBtn) {
-    musicToggleBtn.addEventListener("click", function () {
-      if (currentTrackIdx === -1 && playlist.length) {
-        playTrackAt(0, true);
-        return;
-      }
-      if (!playlist.length) return;
-      if (userAudioPlayer.paused) {
-        userAudioPlayer.play().then(syncPlayerUI).catch(syncPlayerUI);
-      } else {
-        userAudioPlayer.pause();
-        syncPlayerUI();
-      }
-    });
-  }
-
-  if (playerPlayPauseBtnEl) {
-    playerPlayPauseBtnEl.addEventListener("click", function () {
-      if (!playlist.length) return;
-      if (currentTrackIdx === -1) {
-        playTrackAt(0, true);
-        return;
-      }
-      if (userAudioPlayer.paused) {
-        userAudioPlayer.play().then(syncPlayerUI).catch(syncPlayerUI);
-      } else {
-        userAudioPlayer.pause();
-        syncPlayerUI();
-      }
-    });
-  }
-
-  if (playerPrevBtn) {
-    playerPrevBtn.addEventListener("click", function () {
-      if (!playlist.length) return;
-      const prevIdx = currentTrackIdx <= 0 ? playlist.length - 1 : currentTrackIdx - 1;
-      playTrackAt(prevIdx, true);
-    });
-  }
-
-  if (playerNextBtn) {
-    playerNextBtn.addEventListener("click", function () {
-      if (!playlist.length) return;
-      if (shuffleEnabled && playlist.length > 1) {
-        let rand = Math.floor(Math.random() * playlist.length);
-        if (rand === currentTrackIdx) rand = (currentTrackIdx + 1) % playlist.length;
-        playTrackAt(rand, true);
-      } else {
-        const nextIdx = (currentTrackIdx + 1) % playlist.length;
-        playTrackAt(nextIdx, true);
-      }
-    });
-  }
-
-  if (playerShuffleBtn) {
-    playerShuffleBtn.addEventListener("click", function () {
-      shuffleEnabled = !shuffleEnabled;
-      playerShuffleBtn.classList.toggle("active-tool", shuffleEnabled);
-    });
-  }
-
-  if (playerRepeatBtn) {
-    playerRepeatBtn.addEventListener("click", function () {
-      repeatEnabled = !repeatEnabled;
-      userAudioPlayer.loop = repeatEnabled;
-      playerRepeatBtn.classList.toggle("active-tool", repeatEnabled);
-    });
-  }
-
-  if (playerSeekInput) {
-    playerSeekInput.addEventListener("input", function () {
-      if (!isFinite(userAudioPlayer.duration) || userAudioPlayer.duration <= 0) return;
-      const pct = Number(playerSeekInput.value) || 0;
-      userAudioPlayer.currentTime = (pct / 100) * userAudioPlayer.duration;
-      syncPlayerUI();
-    });
-  }
-
-  if (playerVolumeInput) {
-    playerVolumeInput.addEventListener("input", function () {
-      const volPct = Math.max(0, Math.min(100, Number(playerVolumeInput.value) || 0));
-      userAudioPlayer.volume = volPct / 100;
-      if (playerVolumeValue) playerVolumeValue.textContent = volPct + "%";
-    });
-  }
-
-  if (clearPlaylistBtn) {
-    clearPlaylistBtn.addEventListener("click", function () {
-      playlist.forEach(function (tr) {
-        if (tr.url) URL.revokeObjectURL(tr.url);
-      });
-      playlist.length = 0;
-      currentTrackIdx = -1;
-      userAudioPlayer.pause();
-      userAudioPlayer.removeAttribute("src");
-      syncPlayerUI();
-    });
-  }
-
-  userAudioPlayer.addEventListener("timeupdate", syncPlayerUI);
-  userAudioPlayer.addEventListener("loadedmetadata", syncPlayerUI);
-  userAudioPlayer.addEventListener("play", syncPlayerUI);
-  userAudioPlayer.addEventListener("pause", syncPlayerUI);
-  userAudioPlayer.addEventListener("ended", function () {
-    if (repeatEnabled) return;
-    if (!playlist.length) {
-      syncPlayerUI();
-      return;
-    }
-    if (shuffleEnabled && playlist.length > 1) {
-      let rand = Math.floor(Math.random() * playlist.length);
-      if (rand === currentTrackIdx) rand = (currentTrackIdx + 1) % playlist.length;
-      playTrackAt(rand, true);
-    } else if (currentTrackIdx + 1 < playlist.length) {
-      playTrackAt(currentTrackIdx + 1, true);
-    } else {
-      syncPlayerUI();
-    }
-  });
 
   function setupMediaPicker(fileInputEl, labelEl, textEl) {
     labelEl.addEventListener("click", function (e) {
@@ -1183,7 +404,7 @@
       if (localStorage.getItem(MEDIA_PERM_KEY) === "granted") {
         fileInputEl.click();
       } else {
-        openPermissionModal(fileInputEl, "media");
+        openPermissionModal(fileInputEl);
       }
     });
 
@@ -1252,46 +473,23 @@
     });
   }
 
-  // 5. Навигация между Доской, Музыкой, ПИН-экраном и Дневником
-  const pinGateTitle = document.getElementById("pinGateTitle");
-  const pinGateSubtitle = document.getElementById("pinGateSubtitle");
-  const pinInput = document.getElementById("pinInput");
-  const pinConfirmInput = document.getElementById("pinConfirmInput");
-  const pinErrorText = document.getElementById("pinErrorText");
-  const pinSubmitBtn = document.getElementById("pinSubmitBtn");
-
-  function setActiveNav(activeBtn) {
-    [navBoardBtn, navMusicBtn, navDiaryBtn].forEach(function (btn) {
-      if (btn) btn.classList.toggle("active", btn === activeBtn);
-    });
-  }
-
   function showBoardView() {
     diaryUnlocked = false;
     boardView.classList.remove("hidden");
-    musicView.classList.add("hidden");
     pinGateView.classList.add("hidden");
     diaryView.classList.add("hidden");
-    setActiveNav(navBoardBtn);
+    navBoardBtn.classList.add("active");
+    navDiaryBtn.classList.remove("active");
     syncDrawCanvasSize();
   }
 
-  function showMusicView() {
-    diaryUnlocked = false;
-    boardView.classList.add("hidden");
-    musicView.classList.remove("hidden");
-    pinGateView.classList.add("hidden");
-    diaryView.classList.add("hidden");
-    setActiveNav(navMusicBtn);
-    syncPlayerUI();
-  }
-
   function showPinGate() {
+    stopSharedAudio();
     boardView.classList.add("hidden");
-    musicView.classList.add("hidden");
     diaryView.classList.add("hidden");
     pinGateView.classList.remove("hidden");
-    setActiveNav(navDiaryBtn);
+    navBoardBtn.classList.remove("active");
+    navDiaryBtn.classList.add("active");
 
     const savedPin = localStorage.getItem(PIN_KEY);
     pinInput.value = "";
@@ -1319,21 +517,19 @@
       return;
     }
     boardView.classList.add("hidden");
-    musicView.classList.add("hidden");
     pinGateView.classList.add("hidden");
     diaryView.classList.remove("hidden");
-    setActiveNav(navDiaryBtn);
+    navBoardBtn.classList.remove("active");
+    navDiaryBtn.classList.add("active");
     renderPlans();
     renderEntries();
   }
 
   navBoardBtn.addEventListener("click", showBoardView);
-  if (navMusicBtn) navMusicBtn.addEventListener("click", showMusicView);
   navDiaryBtn.addEventListener("click", function () {
     diaryUnlocked = false;
     showPinGate();
   });
-
   document.getElementById("lockDiaryBtn").addEventListener("click", showBoardView);
 
   document.getElementById("pinGateForm").addEventListener("submit", function (e) {
@@ -1369,7 +565,6 @@
     openDiarySection();
   });
 
-  // 6. Смена ПИН-кода и блок Планов
   const togglePlanBtn = document.getElementById("togglePlanBtn");
   const planBox = document.getElementById("planBox");
   togglePlanBtn.addEventListener("click", function () {
@@ -1473,7 +668,6 @@
     renderPlans();
   });
 
-  // 7. Холст элементов (мышь + тач для телефона/планшета)
   function renderItemsIntoCanvas(targetCanvas, itemList, options) {
     const isEditable = Boolean(options && options.editable);
     const onChange = options && options.onChange;
@@ -1504,9 +698,28 @@
         vid.controls = true;
         vid.playsInline = true;
         el.appendChild(vid);
+      } else if (item.type === "audio" && item.content && item.content.src) {
+        const row = document.createElement("div");
+        row.className = "audio-sticker-row";
+
+        const playBtn = document.createElement("button");
+        playBtn.type = "button";
+        playBtn.className = "audio-play-mini";
+        playBtn.textContent = "▶️";
+        playBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          toggleCardAudio(item.content.src, playBtn);
+        });
+
+        const label = document.createElement("span");
+        label.className = "audio-sticker-name";
+        label.textContent = "🎵 " + (item.content.name || "Audio");
+
+        row.append(playBtn, label);
+        el.appendChild(row);
       } else {
         const txt = document.createElement("div");
-        txt.textContent = item.content || "";
+        txt.textContent = typeof item.content === "string" ? item.content : "";
         el.appendChild(txt);
       }
 
@@ -1583,7 +796,7 @@
         }
 
         el.addEventListener("mousedown", function (e) {
-          if (!e.target.closest(".tool-btn") && e.target.tagName !== "VIDEO") {
+          if (!e.target.closest(".tool-btn") && !e.target.closest(".audio-play-mini") && e.target.tagName !== "VIDEO") {
             startDrag(e.clientX, e.clientY);
           }
         });
@@ -1593,7 +806,7 @@
         document.addEventListener("mouseup", endDrag);
 
         el.addEventListener("touchstart", function (e) {
-          if (!e.target.closest(".tool-btn") && e.target.tagName !== "VIDEO" && e.touches[0]) {
+          if (!e.target.closest(".tool-btn") && !e.target.closest(".audio-play-mini") && e.target.tagName !== "VIDEO" && e.touches[0]) {
             startDrag(e.touches[0].clientX, e.touches[0].clientY);
           }
         }, { passive: true });
@@ -1608,19 +821,6 @@
       targetCanvas.appendChild(el);
     });
   }
-
-  // 8. Рисование, ластик и заливка холста
-  const boardContainer = document.getElementById("canvas");
-  const drawCanvas = document.getElementById("drawCanvas");
-  const itemsLayer = document.getElementById("itemsLayer");
-  const toggleDrawBtn = document.getElementById("toggleDrawBtn");
-  const toggleEraserBtn = document.getElementById("toggleEraserBtn");
-  const fillCanvasBtn = document.getElementById("fillCanvasBtn");
-  const brushColorInput = document.getElementById("brushColorInput");
-  const brushSizeInput = document.getElementById("brushSizeInput");
-  const brushSizePreview = document.getElementById("brushSizePreview");
-  const brushSizeValue = document.getElementById("brushSizeValue");
-  const clearDrawingBtn = document.getElementById("clearDrawingBtn");
 
   function updateBrushSizeLabel() {
     const size = Math.max(1, Math.min(48, Number(brushSizeInput && brushSizeInput.value) || 6));
@@ -1824,7 +1024,6 @@
   document.addEventListener("touchend", endStroke);
   window.addEventListener("resize", syncDrawCanvasSize);
 
-  // 9. Записи дневника и модальное окно моментов
   function loadEntries() {
     try {
       return JSON.parse(localStorage.getItem(ENTRIES_KEY) || "[]");
@@ -1851,6 +1050,7 @@
   }
 
   function closeMomentModal() {
+    stopSharedAudio();
     isModalEditing = false;
     modalWindow.classList.remove("editing");
     momentModal.classList.remove("open");
@@ -1905,12 +1105,12 @@
 
   function addItemToModal(type, content) {
     if (!isModalEditing) return;
-    const clean = (content || "").trim();
-    if (!clean) return;
+    if (typeof content === "string" && !content.trim()) return;
+    if (!content) return;
     activeModalItems.push({
       id: Date.now() + Math.random(),
       type: type,
-      content: clean,
+      content: content,
       x: 24 + ((activeModalItems.length * 30) % 240),
       y: 24 + ((activeModalItems.length * 24) % 180),
       rot: 0,
@@ -1921,7 +1121,7 @@
 
   document.getElementById("modalAddNoteBtn").addEventListener("click", function () {
     const inp = document.getElementById("modalNoteInput");
-    addItemToModal("note", inp.value);
+    addItemToModal("note", inp.value.trim());
     inp.value = "";
   });
 
@@ -2060,7 +1260,6 @@
     renderEntries();
   });
 
-  // 10. Живая доска настроения
   let items = [];
   try {
     items = JSON.parse(localStorage.getItem(BOARD_KEY) || "[]");
@@ -2069,7 +1268,9 @@
   }
 
   function saveItems() {
-    localStorage.setItem(BOARD_KEY, JSON.stringify(items));
+    try {
+      localStorage.setItem(BOARD_KEY, JSON.stringify(items));
+    } catch (err) {}
   }
 
   function renderBoard() {
@@ -2077,13 +1278,13 @@
   }
 
   function addItem(type, content) {
-    const clean = (content || "").trim();
-    if (!clean) return;
+    if (typeof content === "string" && !content.trim()) return;
+    if (!content) return;
     setDrawingMode(false);
     items.push({
       id: Date.now() + Math.random(),
       type: type,
-      content: clean,
+      content: content,
       x: 28 + ((items.length * 32) % 260),
       y: 28 + ((items.length * 26) % 200),
       rot: 0,
@@ -2095,7 +1296,7 @@
 
   document.getElementById("addNoteBtn").addEventListener("click", function () {
     const inp = document.getElementById("noteInput");
-    addItem("note", inp.value);
+    addItem("note", inp.value.trim());
     inp.value = "";
   });
 
@@ -2118,6 +1319,7 @@
   });
 
   document.getElementById("clearBoardBtn").addEventListener("click", function () {
+    stopSharedAudio();
     items = [];
     saveItems();
     renderBoard();
@@ -2128,6 +1330,7 @@
   });
 
   document.getElementById("sendToDiaryBtn").addEventListener("click", function () {
+    stopSharedAudio();
     const notes = items.filter(function (it) {
       return it.type === "note";
     }).map(function (it) {
@@ -2139,12 +1342,16 @@
     const vids = items.filter(function (it) {
       return it.type === "video";
     }).length;
+    const audios = items.filter(function (it) {
+      return it.type === "audio";
+    }).length;
     const drawingSnapshot = hasDrawnStroke ? drawCanvas.toDataURL("image/png") : null;
 
     const parts = [];
     if (notes.length) parts.push(t("notesPrefix") + notes.join(", "));
     if (imgs > 0) parts.push(t("photosCount") + imgs);
     if (vids > 0) parts.push(t("videosCount") + vids);
+    if (audios > 0) parts.push(t("audioCount") + audios);
     if (drawingSnapshot) parts.push(t("hasSketch"));
     if (!parts.length) parts.push(t("momentTitle"));
 
